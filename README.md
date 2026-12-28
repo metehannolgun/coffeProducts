@@ -1,51 +1,25 @@
-
-
----
-
 # Coffee Products
 
-This project is a coffee product application built with **React**. The app allows users to browse coffee products, add them to the cart, and remove them. It is built using **Redux Toolkit**, **Material UI**, and a **fake API**.
+Coffee product app with cart state in Redux.
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white) ![Material UI](https://img.shields.io/badge/Material_UI-007FFF?style=flat-square&logo=mui&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
 
 ## Features
 
-- Built with **React**.
-- Uses **Redux Toolkit** for state management.
-- Fetches product data from a **fake API**.
-- Allows users to add and remove products from the **cart**.
-- Responsive design with **Material UI** components.
-- Implements **asyncThunk** for handling asynchronous API requests.
+- Browse products from a mock API
+- Add to and remove from cart
+- Loading and error states
 
-## How It Works
+## Getting started
 
-1. The user can view a list of coffee products on the homepage.
-2. The user can add products to the cart by clicking the "Add to Cart" button.
-3. The user can remove products from the cart by clicking the "Remove" button next to the product in the cart.
+```bash
+git clone https://github.com/metehannolgun/coffeProducts.git
+cd coffeProducts
+cd coffe-shop
+npm install
+npm run dev
+```
 
-## Technologies Used
+---
 
-- **React**: For building the user interface.
-- **Redux Toolkit**: For state management.
-- **Material UI**: For UI components and styling.
-- **Axios**: For making API requests.
-- **asyncThunk**: For asynchronous data fetching.
-
-## Project Structure
-
-- **`/src`**: Contains the components, Redux slices, and Material UI themes.
-- **components**: Reusable UI components like `ProductCard`, `Cart`, `Header`.
-- **redux**: Redux slices for managing product and cart states.
-- **api**: Fake API integration for fetching product data.
-- **styles**: Custom styles and Material UI themes.
-
-## Cart Management Features
-
-- **Add Products to Cart**: You can add products to the cart by clicking the "Add to Cart" button.
-- **Remove Products from Cart**: You can remove products from the cart by clicking the "Remove" button.
-
-## License
-
-This project is licensed under the MIT License.
-
---- 
-
-
+Built by [Metehan Olgun](https://github.com/metehannolgun)
